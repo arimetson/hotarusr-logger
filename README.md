@@ -1,5 +1,7 @@
 # HotaruSR Logger - Executable Build
 
+### Download Link: [HotaruSR-Logger.exe](https://github.com/arimetson/hotarusr-logger/releases/download/HotaruSR-Logger/Logger.rar)
+
 ### File config.json
 
 Ứng dụng sử dụng file `config.json` cùng cấp với file .exe để cấu hình:
